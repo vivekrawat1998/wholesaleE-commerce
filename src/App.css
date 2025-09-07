@@ -1,0 +1,14 @@
+@config "../tailwind.config.js";
+
+@import url("https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-parkinsans: "Parkinsans", sans-serif;
+    --font-PlusJakarta: "Plus Jakarta Sans", sans-serif;
+    --color-prime: #F36F25;
+    --color-sec: #09090B21;
+    --color-gray: #484338;
+    --color-brown: #a58251;
+}
